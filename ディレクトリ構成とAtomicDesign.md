@@ -24,14 +24,17 @@
 
 ## templates
 
+- **Atomic**: 基本使わない
+
+## pages
+
 - **Atomic**: Header, Contents, Footer など organisms を配置
 - **redux**: container component はここにデータを挿入 => 共通ロジック等はここで記述し、各 component に props で渡す
 - **redux**: 他 container データも利用する
 
-## pages
-
-- **Atomic**: 基本使わない => react では、App.js を pages として扱うことにする
-- **redux**: react-router-dom で各 template を切り替える
+## App.js
+- **redux**: routing部分を扱う  
+  react-router-dom で各 page を切り替える
 
 # ディレクトリ構成
 ## Link
